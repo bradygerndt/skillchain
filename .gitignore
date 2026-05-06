@@ -1,0 +1,15 @@
+# Binaries
+skillchain
+sc
+dist/
+
+# Go
+*.test
+*.out
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
